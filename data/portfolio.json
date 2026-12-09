@@ -1,0 +1,226 @@
+{
+  "siteTitle": "Novafe Elvira | Graphic Designer and Streamer",
+  "personalInfo": {
+    "fullName": "Novafe Elvira",
+    "title": "Graphic designer and streamer",
+    "tagline": "May the odds be ever in your favour...",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Photo of Novafe Elvira smiling outdoors with both hands resting under her chin",
+    "cta": {
+      "label": "See my projects",
+      "href": "#projects"
+    }
+  },
+  "navigation": [
+    {
+      "label": "About",
+      "target": "about"
+    },
+    {
+      "label": "Skills",
+      "target": "skills"
+    },
+    {
+      "label": "Projects",
+      "target": "projects"
+    },
+    {
+      "label": "Art",
+      "target": "art"
+    },
+    {
+      "label": "Education",
+      "target": "education"
+    },
+    {
+      "label": "Contact",
+      "target": "contact"
+    }
+  ],
+  "about": {
+    "title": "About me",
+    "paragraphs": [
+      "I'm an all-rounder who is currently a BSIT student at Caraga State University. I bring a mix of skills to the table: I write code, design graphics, stream, and make things by hand.",
+      "Outside of class I cosplay, sew, craft, draw, read, play video games, and watch too many movies and shows."
+    ],
+    "interestsTitle": "Interests",
+    "interests": [
+      "Frontend web development",
+      "Python coding",
+      "Graphic design",
+      "Streaming",
+      "Cosplaying",
+      "Tailoring and sewing",
+      "Crafting",
+      "Drawing",
+      "Reading",
+      "Video games",
+      "Movies and TV shows",
+      "Music"
+    ],
+    "goalsTitle": "Goals",
+    "goals": "To keep growing as a frontend developer and to combine my coding with my design and creative work."
+  },
+  "skillsSection": {
+    "title": "Skills"
+  },
+  "skills": [
+    {
+      "category": "Coding",
+      "items": [
+        "Frontend web development",
+        "Python",
+        "Vibe coding"
+      ]
+    },
+    {
+      "category": "Design and art",
+      "items": [
+        "Graphic design",
+        "Drawing",
+        "Live streaming"
+      ]
+    },
+    {
+      "category": "Making",
+      "items": [
+        "Tailoring and sewing",
+        "Crafting",
+        "Cosplaying"
+      ]
+    }
+  ],
+  "projectsSection": {
+    "title": "Projects",
+    "filterAllLabel": "All"
+  },
+  "projects": [
+    {
+      "title": "HeyitsarisaTV",
+      "description": "My streaming channel, where I play games and hang out with viewers. I handle the channel's look and feel myself.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Illustrated card reading HeyitsarisaTV channel",
+      "technologies": [
+        "Streaming",
+        "Graphic design"
+      ],
+      "link": "https://twitch.tv/heyitsarisatv",
+      "linkLabel": "Visit the channel"
+    },
+    {
+      "title": "MINEX",
+      "description": "A mining equipment monitoring dashboard built as a group project for ITE 18. I was part of the frontend team, working on the Figma design and the Nuxt code.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Illustrated card reading MINEX dashboard",
+      "technologies": [
+        "Frontend",
+        "Nuxt",
+        "Figma"
+      ],
+      "link": "https://github.com/irenerosie-web/ITE-18-FINAL-PROJECT",
+      "linkLabel": "View on GitHub"
+    },
+    {
+      "title": "This portfolio",
+      "description": "A class project for IT 110. The whole site is generated from a single JSON file using fetch() and DOM manipulation, written in plain HTML, CSS, and JavaScript.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Illustrated card reading JSON-driven portfolio",
+      "technologies": [
+        "Frontend",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "JSON"
+      ],
+      "link": "https://github.com/novacanola",
+      "linkLabel": "View on GitHub"
+    }
+  ],
+  "educationSection": {
+    "title": "Education"
+  },
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "dates": "Currently enrolled",
+      "description": "Studying programming, web development, and software projects, including group work on frontend development."
+    }
+  ],
+  "contactSection": {
+    "title": "Contact",
+    "intro": "Want to collaborate or just say hi? Reach me here.",
+    "email": "elviranovafe@gmail.com"
+  },
+  "socialLinks": [
+    {
+      "platform": "Twitch",
+      "url": "https://twitch.tv/heyitsarisa"
+    },
+    {
+      "platform": "X",
+      "url": "https://x.com/arisa_mncrft"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/novacanola"
+    }
+  ],
+  "footer": {
+    "text": "All rights reserved."
+  },
+  "artSection": {
+    "title": "Art",
+    "intro": "A few of my drawings and paintings, including my original characters. Select a piece to see it larger."
+  },
+  "artworks": [
+    {
+      "title": "Original character portrait",
+      "image": "images/art/oc-kimono-thumb.webp",
+      "fullImage": "images/art/oc-kimono.webp",
+      "alt": "Digital portrait of a character with long black hair and red eyes in a crimson kimono, in front of a golden moon"
+    },
+    {
+      "title": "Ari & Isa reference sheet",
+      "image": "images/art/reference-sheet-thumb.webp",
+      "fullImage": "images/art/reference-sheet.webp",
+      "alt": "Character reference sheet showing a dark-haired character in pink and purple outfits with yellow accents, with notes and several face expressions"
+    },
+    {
+      "title": "Robin from Honkai: Star Rail",
+      "image": "images/art/winged-character-thumb.webp",
+      "fullImage": "images/art/winged-character.webp",
+      "alt": "Illustration of a white-haired character with small wings and a purple outfit, framed by a lavender border"
+    },
+    {
+      "title": "Painted portrait",
+      "image": "images/art/painted-portrait-thumb.webp",
+      "fullImage": "images/art/painted-portrait.webp",
+      "alt": "Painted portrait of a woman with wavy brown hair, glasses, and a pink sparkly top against a pink background"
+    },
+    {
+      "title": "Character design, outfit A",
+      "image": "images/art/character-outfit-a-thumb.webp",
+      "fullImage": "images/art/character-outfit-a.webp",
+      "alt": "Full-body drawing of a black-haired character with a white streak wearing a pale blouse and a dark skirt"
+    },
+    {
+      "title": "Character design, outfit B",
+      "image": "images/art/character-outfit-b-thumb.webp",
+      "fullImage": "images/art/character-outfit-b.webp",
+      "alt": "Full-body drawing of the same character wearing a pale blouse and a long maroon skirt"
+    },
+    {
+      "title": "Pixel-style portrait",
+      "image": "images/art/pixel-portrait-thumb.webp",
+      "fullImage": "images/art/pixel-portrait.webp",
+      "alt": "Close-up pixelated portrait in warm red and pink tones"
+    },
+    {
+      "title": "Digital doodle",
+      "image": "images/art/doodle-thumb.webp",
+      "fullImage": "images/art/doodle.webp",
+      "alt": "Digital doodle of a grinning cartoon character in a red jacket and top hat with bold lettering beside it"
+    }
+  ]
+}
