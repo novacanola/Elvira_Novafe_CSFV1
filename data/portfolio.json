@@ -98,7 +98,7 @@
     {
       "title": "HeyitsarisaTV",
       "description": "My streaming channel, where I play games and hang out with viewers. I handle the channel's look and feel myself.",
-      "image": "images/project1.jpg",
+      "image": "images/project1.png",
       "imageAlt": "Illustrated card reading HeyitsarisaTV channel",
       "technologies": [
         "Streaming",
@@ -110,7 +110,7 @@
     {
       "title": "MINEX",
       "description": "A mining equipment monitoring dashboard built as a group project for ITE 18. I was part of the frontend team, working on the Figma design and the Nuxt code.",
-      "image": "images/project2.jpg",
+      "image": "images/project2.png",
       "imageAlt": "Illustrated card reading MINEX dashboard",
       "technologies": [
         "Frontend",
@@ -123,7 +123,7 @@
     {
       "title": "This portfolio",
       "description": "A class project for IT 110. The whole site is generated from a single JSON file using fetch() and DOM manipulation, written in plain HTML, CSS, and JavaScript.",
-      "image": "images/project3.jpg",
+      "image": "images/project3.png",
       "imageAlt": "Illustrated card reading JSON-driven portfolio",
       "technologies": [
         "Frontend",
