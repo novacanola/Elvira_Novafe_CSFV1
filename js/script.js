@@ -46,7 +46,8 @@ function renderHeader(data) {
 function renderHero(info) {
   $("#hero-role").textContent = info.title;
   $("#hero-name").textContent = info.fullName;
-  $("#hero-tagline").textContent = info.tagline;
+  $("#hero-quote").textContent = info.tagline;
+  $("#hero-quote-source").textContent = info.taglineSource ? `\u2014 ${info.taglineSource}` : "";
 
   const cta = $("#hero-cta");
   cta.textContent = info.cta.label;

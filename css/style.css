@@ -422,3 +422,11 @@ main > section > #art-intro { width: 100%; max-width: 68rem; padding-right: 20re
   html { scroll-behavior: auto; }
   .back-to-top:hover { transform: none; }
 }
+
+.hero-tagline cite {
+  display: block;
+  margin-top: 0.6rem;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--gold-text);
+}

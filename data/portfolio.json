@@ -3,7 +3,8 @@
   "personalInfo": {
     "fullName": "Novafe Elvira",
     "title": "Graphic designer and streamer",
-    "tagline": "Look, I'm an atheist, but when God sends me to hell, I want him to hesitate. -Technoblade",
+    "tagline": "Look, I'm an atheist, but when God sends me to hell, I want him to hesitate.",
+    "taglineSource": "Technoblade",
     "profileImage": "images/profile.jpg",
     "profileImageAlt": "Photo of Novafe Elvira smiling outdoors with both hands resting under her chin",
     "cta": {
