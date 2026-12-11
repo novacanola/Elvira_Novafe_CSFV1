@@ -35,8 +35,11 @@ A personal portfolio website that shows my profile, skills, projects, education,
 
 ## Screenshots
 
-Desktop view: `screenshots/desktop.png`
-Mobile view: `screenshots/mobile.jpg`
+### Desktop view
+![Desktop view of the portfolio](screenshots/desktop.png)
+
+### Mobile view
+![Mobile view of the portfolio](screenshots/mobile.png)
 
 ## How to add a project
 
