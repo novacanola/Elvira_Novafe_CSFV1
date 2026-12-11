@@ -30,13 +30,13 @@ A personal portfolio website that shows my profile, skills, projects, education,
 
 ## Links
 
-- Repository: https://github.com/novacanola/REPOSITORY-NAME
-- Live site: https://novacanola.github.io/REPOSITORY-NAME/
+- Repository: https://github.com/novacanola/Elvira_Novafe_CSFV1
+- Live site: https://novacanola.github.io/Elvira_Novafe_CSFV1/
 
 ## Screenshots
 
 Desktop view: `screenshots/desktop.png`
-Mobile view: `screenshots/mobile.png`
+Mobile view: `screenshots/mobile.jpg`
 
 ## How to add a project
 
