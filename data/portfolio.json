@@ -3,7 +3,7 @@
   "personalInfo": {
     "fullName": "Novafe Elvira",
     "title": "Graphic designer and streamer",
-    "tagline": "May the odds be ever in your favour...",
+    "tagline": "Look, I'm an atheist, but when God sends me to hell, I want him to hesitate. -Technoblade",
     "profileImage": "images/profile.jpg",
     "profileImageAlt": "Photo of Novafe Elvira smiling outdoors with both hands resting under her chin",
     "cta": {
@@ -132,7 +132,7 @@
         "JavaScript",
         "JSON"
       ],
-      "link": "https://github.com/novacanola",
+      "link": "https://github.com/novacanola/Elvira_Novafe_CSFV1",
       "linkLabel": "View on GitHub"
     }
   ],
@@ -155,7 +155,7 @@
   "socialLinks": [
     {
       "platform": "Twitch",
-      "url": "https://twitch.tv/heyitsarisa"
+      "url": "https://twitch.tv/heyitsarisatv"
     },
     {
       "platform": "X",
@@ -217,7 +217,7 @@
       "alt": "Close-up pixelated portrait in warm red and pink tones"
     },
     {
-      "title": "Digital doodle",
+      "title": "Caine from The Amazing Digital Circus",
       "image": "images/art/doodle-thumb.webp",
       "fullImage": "images/art/doodle.webp",
       "alt": "Digital doodle of a grinning cartoon character in a red jacket and top hat with bold lettering beside it"
